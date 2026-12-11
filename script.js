@@ -4,7 +4,7 @@
 /* ===== 1. SAMPLE DATA  (edit text, files, messages and quiz questions here) ===== */
 
 const IMAGES = {
-  logo: 'assets/leaf.svg',
+  logo: 'assets/tfd_logo_no_bg.webp',
   // These are optional thumbnail assets, not chart data or live visualizations.
   recruit: 'images/file-recruit.jpg',
   budget: 'images/file-budget.jpg',
